@@ -1,0 +1,26 @@
+#include <stdio.h>
+int main()
+{
+    int employeeID;
+    float basic, hra, gross, pf, income, total, net;
+    printf("Enter Employee ID:");
+    scanf("%d", &employeeID);
+    printf("Enter Basic Salary:");
+    scanf("%f", &basic);
+    hra = (basic*20/100);
+    gross = basic+hra;
+    pf = (basic*12/100);
+    income = (basic*5/100);
+    total = pf+income;
+    net = gross-total;
+    printf("\n ---Salary Slip--- \n");
+    printf("Employee ID = %d\n", employeeID);
+    printf("Basic Salary = %.2f\n", basic);
+    printf("HRA = %.2f\n", hra);
+    printf("Gross Salary = %.2f\n", gross);
+    printf("PF = %.2f\n", pf);
+    printf("Income Tax = %.2f\n", income);
+    printf("Total Deductions = %.2f\n", total);
+    printf("Net Salary = %.2f\n", net);
+    return 0;
+}
